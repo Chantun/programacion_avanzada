@@ -1,10 +1,13 @@
 # Programacón avanzada
 
-Repositorio con los trabajos prácticos y entregas de la materia **Programación avanzada**, cátedra **Ernesto Ledesma**, **UADER FCyT**.
+Repositorio con los trabajos prácticos y entregas de la materia **Programación avanzada**.
 
 ## Información
 
+- **UADER FCyT**
+
 - **Alumno:** Santiago Mout
+- **Profesor:** Ernesto Ledesma
 - **Año:** 2026
 
 ## Trabajos
